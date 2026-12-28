@@ -4,7 +4,6 @@ set -o pipefail
 # --- Config (same variables as earlier scripts) ---
 MSP="" # The first part of the MSP URL
 token=""            # MSP token (raw token or "Token <value>")
-token="" # The MSP token
 boxGID=""           # Fallback box GUID
 default_box_id="$boxGID"
 DATE="${DATE:-$(date -u '+%Y-%m-%d %H:%M:%S UTC')}"
