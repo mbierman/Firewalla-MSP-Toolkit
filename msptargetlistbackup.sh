@@ -5,8 +5,8 @@ MSP="" #MSP subdomain
 token="" #MSP Token
 default_box_id="" # Default box GUID for -j (or set boxGID below)
 boxGID="${boxGID:-$default_box_id}"
-default_box_name="${default_box_name:-boxname}" # change "boxname" to the default box name of the ID above.
-base_target_dir="" # e.g. /Users/michael/Documents/Applications/Firewalla/target lists
+default_box_name="${default_box_name:-default}" # change "boxname" to the default box name of the ID above.
+base_target_dir="" # e.g. /Users/michael/Documents/Firewalla/target lists
 global="${base_target_dir}/global"
 goldplus="${base_target_dir}/${default_box_name}"
 
