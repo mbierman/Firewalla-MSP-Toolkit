@@ -2,7 +2,7 @@
 set -o pipefail
 
 # --- Config (same variables as earlier scripts) ---
-MSP="kaleb" # The first part of the MSP URL
+MSP="" # The first part of the MSP URL
 token=""            # MSP token (raw token or "Token <value>")
 token="" # The MSP token
 boxGID=""           # Fallback box GUID
